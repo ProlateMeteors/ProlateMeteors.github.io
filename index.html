@@ -3,16 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, maximum-scale=1">
-  <title>Prolate Meteors</title>
+  <title>Prolate Meteors | Software that runs your business</title>
+  <meta name="description" content="Prolate Meteors is a South African software company. We build business systems, websites and apps, and we make Nova, an all-in-one platform for running your business.">
   <link rel="icon" href="img/logo.png" type="image/png">
   <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css">
   <link rel="stylesheet" href="js/fancybox/jquery.fancybox.css" type="text/css" media="screen" />
   <link href="css/style.css" rel="stylesheet" type="text/css"> 
   <link href="css/font-awesome.css" rel="stylesheet" type="text/css"> 
   <link href="css/animate.css" rel="stylesheet" type="text/css">
+  <style>
+    .hero_btn { display: inline-block; padding: 12px 26px; margin: 0 10px 10px 0; border-radius: 4px; font-weight: 600; font-size: 16px; text-decoration: none; }
+    .hero_btn.primary { background: #e8562a; color: #fff; }
+    .hero_btn:hover { opacity: .9; color: #fff; text-decoration: none; }
+    #nova { padding: 70px 0; background: #f7f7f7; }
+    #nova h2 { margin-bottom: 10px; }
+    #nova .nova_text { font-size: 17px; line-height: 1.7; margin: 15px 0 25px; }
+    #nova img { max-width: 100%; border-radius: 6px; }
+    .isotope-item .overlay-container{background:#fff;overflow:hidden}
+.isotope-item .overlay-container>img{width:100%;height:auto;aspect-ratio:8/3;object-fit:contain;display:block}
+.isotope-item .btn-block{overflow:hidden;text-overflow:ellipsis}
+@media (max-width: 767px) {
+      #mainNav { display: flex; flex-wrap: nowrap; justify-content: space-between; }
+      #mainNav > li { display: block; float: none; flex: 1 1 auto; margin: 0; }
+      #mainNav > li > a { float: none; padding: 10px 4px; font-size: 13px; letter-spacing: 0; white-space: nowrap; }
+    }
+  </style>
   <link href="//netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-  <script type="text/javascript" src="js/ReturntoTopArrow.js"></script>
   <script type="text/javascript" src="js/PageProgressBar.js"></script>
 <!--[if lt IE 9]>
     <script src="js/respond-1.1.0.min.js"></script>
@@ -53,6 +70,7 @@
         </div>
 	    <div id="main-nav" class="collapse navbar-collapse navStyle">
 			<ul class="nav navbar-nav" id="mainNav">
+			  <li><a href="#nova" class="scroll-link">Nova</a></li>
 			  <li><a href="#service" class="scroll-link">Services</a></li>
 			  <li><a href="#portfolio" class="scroll-link">Portfolio</a></li> 
 			  <li><a href="#aboutUs" class="scroll-link">About</a></li>
@@ -65,41 +83,56 @@
 <!--Header_section--> 
 
 
+<!--Nova-->
+<section id="nova">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h2>Nova by Prolate Meteors</h2>
+        <p class="nova_text">Our own business operating system. Nova brings invoicing, accounting, inventory and document scanning into one cloud platform, with AI insights to help you make decisions faster. It's built for agriculture, retail, services and property businesses.</p>
+        <a href="https://nova.prolatemeteors.com" target="_blank" rel="noopener" class="hero_btn primary">Visit Nova</a>
+      </div>
+      <div class="col-md-6"><img src="img/nova_cover.png" alt="Nova by Prolate Meteors"></div>
+    </div>
+  </div>
+</section>
+<!--Nova-->
+
 <!--Service-->
 <section  id="service">
   <div class="container">
      <!-- Return to Top -->
      <a href="#carousel" id="return-to-top"><i class="icon-chevron-up"></i></a>
     <h2>Services</h2>
-	<h6>Together, we develop a growth plan tailored to your business as well as your specific circumstances.</h6>
+	<h6>We design, build and run the software your business needs.</h6>
     <div class="service_wrapper">
       <div class="row">
         <div class="col-md-3">
 			<div class="service_icon delay-03s animated wow  zoomIn"> <span><i class="fa fa-crosshairs"></i></span> </div>
           	  <div class="service_block">
-            	<h3 class="animated fadeInUp wow">Analytics</h3>
-            	<p class="animated fadeInDown wow">Data Collection <br>Systematic Reviews <br>Technical Reporting <br>Research and Development </p>
+            	<h3 class="animated fadeInUp wow">Software and Business Systems</h3>
+            	<p class="animated fadeInDown wow">Custom Web Platforms <br>Automation <br>Cloud Hosting <br>Ongoing Support</p>
           	  </div>
         </div>
         <div class="col-md-3"> 
 			<div class="service_icon icon2  delay-03s animated wow zoomIn"> <span><i class="fa fa-tree"></i></span> </div> 
 			  <div class="service_block">
-                <h3 class="animated fadeInUp wow">Design</h3>
-                <p class="animated fadeInDown wow">Graphics <br>User Experience <br>Web and Mobile Apps <br>Workspace and Interior</p>
+                <h3 class="animated fadeInUp wow">Web and Mobile Apps</h3>
+                <p class="animated fadeInDown wow">Websites <br>Online Shops <br>Mobile Apps <br>User Experience Design</p>
           	  </div>
         </div>
 		<div class="col-md-3">
 			<div class="service_icon icon3  delay-03s animated wow zoomIn"> <span><i class="fa fa-twitter"></i></span> </div>
 			  <div class="service_block">
-				<h3 class="animated fadeInUp wow">Media</h3>
-				<p class="animated fadeInDown wow">Digital Marketing <br>Content Blogging <br>Online Distribution <br>E-commerce Management</p>
+				<h3 class="animated fadeInUp wow">Data and Research</h3>
+				<p class="animated fadeInDown wow">Data Collection <br>Analytics <br>Technical Reporting <br>Research and Development</p>
 			  </div>
 		</div>
         <div class="col-md-3">
 			<div class="service_icon icon3  delay-03s animated wow zoomIn"> <span><i class="fa fa-building-o "></i></span> </div>
           	  <div class="service_block">
-                <h3 class="animated fadeInUp wow">E-Learning</h3>
-                <p class="animated fadeInDown wow">Online Coaching <br>Career Guidance <br>Learning Content <br>Management Systems</p>
+                <h3 class="animated fadeInUp wow">Design and Digital Marketing</h3>
+                <p class="animated fadeInDown wow">Branding <br>Graphics <br>Social Media <br>Content</p>
           	  </div>
         </div>
       </div> 
@@ -124,8 +157,9 @@
 						<div class="filters text-center">
 							<ul class="nav nav-pills">
 								<li class="active"><a href="#portfolio" data-filter="*">All</a></li>
-								<li><a href="#portfolio" data-filter=".web-design">Web Design</a></li>
-								<li><a href="#portfolio" data-filter=".mobile-apps">Mobile Apps</a></li>
+								<li><a href="#portfolio" data-filter=".web-design">Websites</a></li>
+								<li><a href="#portfolio" data-filter=".design-marketing">Design and Marketing</a></li>
+								<li><a href="#portfolio" data-filter=".own-projects">Prolate Projects</a></li>
 							</ul>
 						</div>
 						<!-- isotope filters end -->
@@ -171,7 +205,7 @@
 								<!-- Modal end -->
 							</div>
 
-							<div class="col-sm-6 col-md-3 isotope-item app-development">
+							<div class="col-sm-6 col-md-3 isotope-item design-marketing">
 								<div class="image-box">
 									<div class="overlay-container">
 										<img src="img/aqua-baloo.png" alt="">
@@ -209,7 +243,7 @@
 								<!-- Modal end -->
 							</div>
 							
-							<div class="col-sm-6 col-md-3 isotope-item web-design">
+							<div class="col-sm-6 col-md-3 isotope-item design-marketing">
 								<div class="image-box">
 									<div class="overlay-container">
 										<img src="img/rhsresidence-logo.png" alt="">
@@ -246,14 +280,14 @@
 								<!-- Modal end -->
 							</div>
 							
-							<div class="col-sm-6 col-md-3 isotope-item mobile-apps">
+							<div class="col-sm-6 col-md-3 isotope-item own-projects">
 								<div class="image-box">
 									<div class="overlay-container">
 										<img src="img/nova_cover.png" alt="">
 										<a class="overlay" data-toggle="modal" data-target="#project-4">
 										</a>
 									</div>
-									<a class="btn btn-default btn-block" data-toggle="modal" data-target="#project-4">Nova Accounting</a>
+									<a class="btn btn-default btn-block" data-toggle="modal" data-target="#project-4">Nova</a>
 								</div>
 								<!-- Modal -->
 								<div class="modal fade" id="project-4" tabindex="-1" role="dialog" aria-labelledby="project-4-label" aria-hidden="true">
@@ -269,11 +303,119 @@
 													<div class="col-md-12">
 														<img src="img/nova.png" alt="">
 														<br/>
-														<h3>Nova Accounting</h3>
-														<p>Nova Accounting is an AI-powered business operations and accounting platform developed by Prolate Meteors. Built for modern businesses, Nova combines smart invoicing, OCR-powered document processing, inventory management, AI insights, workspace collaboration, and automated financial workflows into one unified cloud platform. Designed to support multiple industries, including agriculture, retail, services, and property management, Nova helps businesses streamline operations, reduce manual work, and scale efficiently through intelligent automation.</p>
+														<h3>Nova</h3>
+														<p>Nova is an AI-powered business operations and accounting platform developed by Prolate Meteors. Built for modern businesses, Nova combines smart invoicing, OCR-powered document processing, inventory management, AI insights, workspace collaboration, and automated financial workflows into one unified cloud platform. Designed to support multiple industries, including agriculture, retail, services, and property management, Nova helps businesses streamline operations, reduce manual work, and scale efficiently through intelligent automation.</p>
 														<p class="cta-link">
     													Visit the official website: <a href="https://nova.prolatemeteors.com" target="_blank" rel="noopener">nova.prolatemeteors.com</a>
   														</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal-footer">
+												<button type="button" class="btn btn-sm btn-default" data-dismiss="modal">Close</button>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Modal end -->
+							</div>
+
+							<div class="col-sm-6 col-md-3 isotope-item web-design">
+								<div class="image-box">
+									<div class="overlay-container">
+										<img src="img/nutek-site.png" alt="Nutek Group">
+										<a class="overlay" data-toggle="modal" data-target="#project-5">
+										</a>
+									</div>
+									<a class="btn btn-default btn-block" data-toggle="modal" data-target="#project-5">Nutek Group</a>
+								</div>
+								<!-- Modal -->
+								<div class="modal fade" id="project-5" tabindex="-1" role="dialog" aria-labelledby="project-5-label" aria-hidden="true">
+									<div class="modal-dialog modal-lg">
+										<div class="modal-content">
+											<div class="modal-header">
+												<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+												<h4 class="modal-title" id="project-5-label">Nutek Group</h4>
+											</div>
+											<div class="modal-body">
+												<div class="row">
+													<div class="col-md-12">
+														<img src="img/nutek-site.png" alt="Nutek Group">
+														<br/>
+														<h3>Nutek Group</h3>
+														<p>Nutek Group is an electrical engineering company in Mokopane, Limpopo, offering industrial, construction and residential electrical work and a 24-hour callout service. Prolate Meteors built and looks after its website. Visit <a href="https://www.nutekgroup.org" target="_blank" rel="noopener">nutekgroup.org</a></p>
+													</div>
+												</div>
+											</div>
+											<div class="modal-footer">
+												<button type="button" class="btn btn-sm btn-default" data-dismiss="modal">Close</button>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Modal end -->
+							</div>
+
+							<div class="col-sm-6 col-md-3 isotope-item own-projects">
+								<div class="image-box">
+									<div class="overlay-container">
+										<img src="img/prolate-agro-orange.jpg" alt="Prolate Agro logo">
+										<a class="overlay" data-toggle="modal" data-target="#project-6">
+										</a>
+									</div>
+									<a class="btn btn-default btn-block" data-toggle="modal" data-target="#project-6">Prolate Agro</a>
+								</div>
+								<!-- Modal -->
+								<div class="modal fade" id="project-6" tabindex="-1" role="dialog" aria-labelledby="project-6-label" aria-hidden="true">
+									<div class="modal-dialog modal-lg">
+										<div class="modal-content">
+											<div class="modal-header">
+												<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+												<h4 class="modal-title" id="project-6-label">Prolate Agro</h4>
+											</div>
+											<div class="modal-body">
+												<div class="row">
+													<div class="col-md-12">
+														<img src="img/prolate-agro-avocado.png" alt="Prolate Agro logo" style="max-width:400px;width:100%;display:block;margin:0 auto">
+														<br/>
+														<h3>Prolate Agro</h3>
+														<p>Prolate Agro is our agro-processing venture in Makotse, Limpopo. It grows Cara Cara and Valencia oranges and macadamias, and works with a network of local farmers to make juice and dried fruit. Businesses can also order their own branded juice line, with bottling, labelling and cold storage, and their orders and stock run on Nova.</p>
+													</div>
+												</div>
+											</div>
+											<div class="modal-footer">
+												<button type="button" class="btn btn-sm btn-default" data-dismiss="modal">Close</button>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Modal end -->
+							</div>
+
+							<div class="col-sm-6 col-md-3 isotope-item design-marketing">
+								<div class="image-box">
+									<div class="overlay-container">
+										<img src="img/pl-agri-innovation.png" alt="PL Agri-Innovation">
+										<a class="overlay" data-toggle="modal" data-target="#project-7">
+										</a>
+									</div>
+									<a class="btn btn-default btn-block" data-toggle="modal" data-target="#project-7">PL Agri-Innovation</a>
+								</div>
+								<!-- Modal -->
+								<div class="modal fade" id="project-7" tabindex="-1" role="dialog" aria-labelledby="project-7-label" aria-hidden="true">
+									<div class="modal-dialog modal-lg">
+										<div class="modal-content">
+											<div class="modal-header">
+												<button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+												<h4 class="modal-title" id="project-7-label">PL Agri-Innovation</h4>
+											</div>
+											<div class="modal-body">
+												<div class="row">
+													<div class="col-md-12">
+														<img src="img/pl-agri-innovation.png" alt="PL Agri-Innovation">
+														<br/>
+														<h3>PL Agri-Innovation</h3>
+														<p>PL Agri-Innovation is an agricultural company. Prolate Meteors designed its logo.</p>
 													</div>
 												</div>
 											</div>
@@ -340,20 +482,18 @@
 <div class="inner_wrapper about-us aboutUs-container fadeInLeft animated wow">
   <div class="container">
     <h2>About Us</h2>
-	<h6>Join us on our journey to simplify how you manage your organizations using next-generation of technologies and data mining techniques.</h6>
+	<h6>Technology that helps your business run better.</h6>
     <div class="inner_section">
  <div class="row">
       <div class="col-md-6"> <img class="img-responsive" src="img/about1.jpg" align=""> </div>
       <div class="col-md-6">
         <h3>ProMet</h3>
-        <p> We provide entrepreneurs with solutions to help them operate their businesses efficiently and promote more growth.  
-            The idea behind ProMet, short for Prolate Meteors, is to allow companies to outsource Research & Development Power, Marketing Resources, and Design Work. We also specialize in E-learning and Content Creation. Students that are part of our programs not only receive online classes and studying material but get the opportunity to be guided in building their careers.
-        </p> 
+        <p>Prolate Meteors (ProMet) helps businesses run better with technology. We build software, look after websites and marketing for clients like Nkumpi Trading, Aqua Baloo and RHS Residence, and we make Nova for businesses that want everything in one place.</p> 
 									<ul class="about-us-list">
 									    <p>If you answer 'Yes' one of the questions below, then you should contact us. Are you</p>
 										<li class="points">a startup company looking to grow your brand on the online market?</li> 
                                         <li class="points">an establishment that wants to improve their user experience?</li>
-										<li class="points">a student looking for online learning resources and career guidance?</li>
+										<li class="points">a business that wants invoicing, accounting and stock in one system?</li>
 									</ul><!-- /.about-us-list -->
 								 
       </div>
@@ -424,8 +564,7 @@
 <script src="js/fancybox/jquery.fancybox.pack.js" type="text/javascript"></script> 
 <script type="text/javascript" src="js/wow.js"></script> 
 <script type="text/javascript" src="js/custom.js"></script>
-<script type="text/javascript" src="plugins/jquery.min.js"></script>
-<script type="text/javascript" src="bootstrap/js/bootstrap.min.js"></script>
+<script type="text/javascript" src="js/ReturntoTopArrow.js"></script>
 <script type="text/javascript" src="plugins/modernizr.js"></script>
 <script type="text/javascript" src="plugins/isotope/isotope.pkgd.min.js"></script>
 <script type="text/javascript" src="plugins/jquery.backstretch.min.js"></script>
