@@ -19,7 +19,10 @@
     #nova h2 { margin-bottom: 10px; }
     #nova .nova_text { font-size: 17px; line-height: 1.7; margin: 15px 0 25px; }
     #nova img { max-width: 100%; border-radius: 6px; }
-    @media (max-width: 767px) {
+    .isotope-item .overlay-container{background:#fff;overflow:hidden}
+.isotope-item .overlay-container>img{width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;display:block}
+.isotope-item .btn-block{overflow:hidden;text-overflow:ellipsis}
+@media (max-width: 767px) {
       #mainNav { display: flex; flex-wrap: nowrap; justify-content: space-between; }
       #mainNav > li { display: block; float: none; flex: 1 1 auto; margin: 0; }
       #mainNav > li > a { float: none; padding: 10px 4px; font-size: 13px; letter-spacing: 0; white-space: nowrap; }
