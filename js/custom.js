@@ -56,71 +56,19 @@ $(document).ready(function() {
         }
     });
 
-    var container = $('#portfolio_wrapper');
-
-
-    container.isotope({
-        animationEngine: 'best-available',
-        animationOptions: {
-            duration: 200,
-            queue: false
-        },
-        layoutMode: 'fitRows'
-    });
-
-    $('#filters a').click(function() {
-        $('#filters a').removeClass('active');
-        $(this).addClass('active');
+    // Portfolio tabs: show only the projects in the chosen group
+    $('.filters a').click(function(e) {
+        e.preventDefault();
+        $('.filters li').removeClass('active');
+        $(this).parent().addClass('active');
         var selector = $(this).attr('data-filter');
-        container.isotope({
-            filter: selector
-        });
-        setProjects();
-        return false;
-    });
-
-    function splitColumns() {
-        var winWidth = $(window).width(),
-            columnNumb = 1;
-
-
-        if (winWidth > 1024) {
-            columnNumb = 4;
-        } else if (winWidth > 900) {
-            columnNumb = 2;
-        } else if (winWidth > 479) {
-            columnNumb = 2;
-        } else if (winWidth < 479) {
-            columnNumb = 1;
+        var items = $('.isotope-container .isotope-item');
+        if (selector === '*') {
+            items.fadeIn(200);
+        } else {
+            items.not(selector).hide();
+            items.filter(selector).fadeIn(200);
         }
-
-        return columnNumb;
-    }
-	
-    function setColumns() {
-        var winWidth = $(window).width(),
-            columnNumb = splitColumns(),
-            postWidth = Math.floor(winWidth / columnNumb);
-
-        container.find('.portfolio-item').each(function() {
-            $(this).css({
-                width: postWidth + 'px'
-            });
-        });
-    }
-
-    function setProjects() {
-        setColumns();
-        container.isotope('reLayout');
-    }
-
-    container.imagesLoaded(function() {
-        setColumns();
-    });
-
-
-    $(window).bind('resize', function() {
-        setProjects();
     });
 
    $(".fancybox").fancybox();
@@ -131,11 +79,3 @@ wow = new WOW({
     offset: 100
 });
 wow.init();
-document.getElementById('').onclick = function() {
-    var section = document.createElement('section');
-    section.className = 'wow fadeInDown';
-    section.className = 'wow shake';
-    section.className = 'wow zoomIn';
-    section.className = 'wow lightSpeedIn';
-    this.parentNode.insertBefore(section, this);
-};
