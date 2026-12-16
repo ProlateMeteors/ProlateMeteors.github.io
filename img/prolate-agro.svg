@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
-  <rect width="1200" height="720" fill="#1f5130"/>
-  <circle cx="930" cy="360" r="210" fill="#f28c1c"/>
-  <circle cx="930" cy="360" r="210" fill="none" stroke="#ffb347" stroke-width="18"/>
-  <path d="M930 150 Q990 90 1060 110 Q1010 170 930 150 Z" fill="#6fbf4a"/>
-  <text x="90" y="330" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="700" fill="#ffffff">Prolate Agro</text>
-  <text x="94" y="410" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#e8f3e3">Juice, citrus and dried fruit</text>
-  <text x="94" y="465" font-family="Arial, Helvetica, sans-serif" font-size="40" fill="#e8f3e3">from Limpopo</text>
-</svg>
