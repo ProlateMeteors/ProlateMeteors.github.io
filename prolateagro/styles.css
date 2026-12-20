@@ -174,13 +174,17 @@ p { margin: 0; }
 .season-now { color: var(--ink-soft); }
 .season-now strong { color: var(--orange-deep); }
 .cal { display: grid; gap: 6px; }
-.cal-row { display: grid; grid-template-columns: 110px repeat(12, minmax(0, 1fr)); gap: 4px; align-items: center; }
+.cal-row { display: grid; grid-template-columns: 120px repeat(12, minmax(0, 1fr)); gap: 4px; align-items: center; }
 .cal-row > span:first-child { font-weight: 600; font-size: 15px; color: var(--green); }
 .cal-row > span[data-m] { height: 30px; border-radius: 8px; background: var(--mist); position: relative; }
 .cal-head > span[data-m] { height: auto; background: none; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); padding-bottom: 4px; }
 .cal-head abbr { text-decoration: none; display: none; }
 .cal-row.f-orange > .on { background: #F28C28; }
 .cal-row.f-avo > .on { background: #4E7A2E; }
+.cal-row.f-maca > .on { background: #A9743F; }
+.cal-row.f-pecan > .on { background: #6B4226; }
+.cal-row[data-soon] > .on { opacity: .45; }
+.cal-row > span:first-child small { display: block; font-size: 11px; font-weight: 500; color: var(--ink-soft); }
 .cal-row.f-mango > .on { background: #F5B82E; }
 .cal-row.f-litchi > .on { background: #D9465B; }
 .cal-row.f-peach > .on { background: #F7A57A; }
@@ -247,7 +251,7 @@ p { margin: 0; }
   .hero-bg img { object-position: 35% 0%; }
   .hero-bg::after { background: linear-gradient(0deg, rgba(15, 26, 19, 1) 0%, rgba(15, 26, 19, 0) 45%); }
   .farm-photos figure { height: 280px; }
-  .cal-row { grid-template-columns: 74px repeat(12, minmax(0, 1fr)); gap: 3px; }
+  .cal-row { grid-template-columns: 84px repeat(12, minmax(0, 1fr)); gap: 3px; }
   .cal-row > span:first-child { font-size: 13px; }
   .cal-row > span[data-m] { height: 24px; border-radius: 6px; }
   .cal-head abbr { display: inline; }

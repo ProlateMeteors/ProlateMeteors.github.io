@@ -87,7 +87,7 @@
     c.style.animationDelay = (Number(c.getAttribute("data-m")) * 40) + "ms";
   });
   var picking = [];
-  document.querySelectorAll(".cal-row[data-fruit]").forEach(function (row) {
+  document.querySelectorAll(".cal-row[data-fruit]:not([data-soon])").forEach(function (row) {
     if (row.querySelector('[data-m="' + m + '"].on')) picking.push(row.getAttribute("data-fruit"));
   });
   var now = document.getElementById("season-now");
@@ -95,7 +95,17 @@
     var list = picking.length > 1 ? picking.slice(0, -1).join(", ") + " and " + picking[picking.length - 1] : picking[0];
     now.innerHTML = picking.length
       ? "<strong>In season this " + NAMES[m] + ":</strong> " + list + "."
-      : "Nothing is being picked in " + NAMES[m] + ". Ask us what's in stock.";
+      : nextHarvest();
+  }
+  function nextHarvest() {
+    for (var k = 1; k <= 12; k++) {
+      var mm = (m + k) % 12, names = [];
+      document.querySelectorAll(".cal-row[data-fruit]:not([data-soon])").forEach(function (row) {
+        if (row.querySelector('[data-m="' + mm + '"].on')) names.push(row.getAttribute("data-fruit"));
+      });
+      if (names.length) return "Next harvest: " + names.join(" and ") + " from " + NAMES[mm] + ".";
+    }
+    return "What we pick, month by month.";
   }
 
   var y = document.getElementById("year");
