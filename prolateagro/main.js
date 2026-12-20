@@ -79,6 +79,18 @@
     });
   }
 
+  // Orange season: mark this month
+  var months = document.querySelectorAll("#months li");
+  var now = document.getElementById("season-now");
+  var m = new Date().getMonth();
+  if (months[m]) {
+    months[m].classList.add("now");
+    var inSeason = months[m].classList.contains("on");
+    if (now) now.innerHTML = inSeason
+      ? "<strong>In season now.</strong> We pick oranges from January to July."
+      : "Our next orange harvest starts in January.";
+  }
+
   var y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 })();
