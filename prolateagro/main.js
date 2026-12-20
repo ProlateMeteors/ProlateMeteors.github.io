@@ -59,25 +59,6 @@
     o.observe(el);
   });
 
-  // Product filters
-  var chips = document.querySelectorAll(".chip");
-  var products = document.querySelectorAll(".product");
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      var f = chip.getAttribute("data-filter");
-      chips.forEach(function (c) {
-        var on = c === chip;
-        c.classList.toggle("is-active", on);
-        c.setAttribute("aria-pressed", on ? "true" : "false");
-      });
-      products.forEach(function (p) {
-        var show = f === "all" || p.getAttribute("data-cat") === f;
-        p.classList.toggle("is-hidden", !show);
-        if (show) p.classList.add("is-in");
-      });
-    });
-  });
-
   // Underline the nav link of the section on screen
   var links = document.querySelectorAll(".nav a");
   if ("IntersectionObserver" in window) {
