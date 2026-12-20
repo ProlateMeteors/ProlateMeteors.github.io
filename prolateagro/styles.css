@@ -185,6 +185,7 @@ p { margin: 0; }
 .cal-row.f-pecan > .on { background: #6B4226; }
 .cal-row[data-soon] > .on { opacity: .45; }
 .cal-row > span:first-child small { display: block; font-size: 11px; font-weight: 500; color: var(--ink-soft); }
+.cal-row.f-banana > .on { background: #E8D44D; }
 .cal-row.f-mango > .on { background: #F5B82E; }
 .cal-row.f-litchi > .on { background: #D9465B; }
 .cal-row.f-peach > .on { background: #F7A57A; }

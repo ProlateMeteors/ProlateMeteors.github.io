@@ -41,7 +41,7 @@
 
   // Count up the big numbers once
   document.querySelectorAll("[data-count]").forEach(function (el) {
-    var target = parseInt(el.getAttribute("data-count"), 10);
+    var target = parseInt(el.getAttribute("data-count"), 10), suffix = el.getAttribute("data-suffix") || "";
     if (reduce || !("IntersectionObserver" in window) || !target) return;
     el.textContent = "0";
     var started = false;
@@ -52,7 +52,7 @@
       var t0 = performance.now(), dur = 1200;
       (function step(now) {
         var p = Math.min((now - t0) / dur, 1);
-        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+        el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))) + (p < 1 ? "" : suffix);
         if (p < 1) requestAnimationFrame(step);
       })(t0);
     }, { threshold: 0.6 });
