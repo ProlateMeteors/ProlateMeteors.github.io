@@ -173,11 +173,24 @@ p { margin: 0; }
 .season h3 { font-size: 26px; }
 .season-now { color: var(--ink-soft); }
 .season-now strong { color: var(--orange-deep); }
-.months { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; }
-.months li { text-align: center; font-size: 14px; font-weight: 600; padding: 12px 0; border-radius: 10px; background: var(--mist); color: var(--ink-soft); position: relative; }
-.months li.on { background: var(--peach); color: var(--green); }
-.months li.now { outline: 2.5px solid var(--green); outline-offset: 2px; }
-.months li.now::after { content: "Now"; position: absolute; left: 50%; top: calc(100% + 8px); transform: translateX(-50%); font-size: 12px; color: var(--green); }
+.cal { display: grid; gap: 6px; }
+.cal-row { display: grid; grid-template-columns: 110px repeat(12, minmax(0, 1fr)); gap: 4px; align-items: center; }
+.cal-row > span:first-child { font-weight: 600; font-size: 15px; color: var(--green); }
+.cal-row > span[data-m] { height: 30px; border-radius: 8px; background: var(--mist); position: relative; }
+.cal-head > span[data-m] { height: auto; background: none; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); padding-bottom: 4px; }
+.cal-head abbr { text-decoration: none; display: none; }
+.cal-row.f-orange > .on { background: #F28C28; }
+.cal-row.f-avo > .on { background: #4E7A2E; }
+.cal-row.f-mango > .on { background: #F5B82E; }
+.cal-row.f-litchi > .on { background: #D9465B; }
+.cal-row.f-peach > .on { background: #F7A57A; }
+.cal-row > span.now { box-shadow: 0 0 0 2px var(--green); }
+.cal-head > span.now { box-shadow: none; color: var(--green); }
+.cal-head > span.now .cal-full::after { content: " · now"; }
+.cal-row .on { transform-origin: left; }
+.js .season.is-in .cal-row .on { animation: grow .7s var(--ease) both; }
+@keyframes grow { from { transform: scaleX(0); opacity: 0; } }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 .season-note { margin-top: 34px; font-size: 15px; color: var(--ink-soft); }
 
 /* Order */
@@ -234,7 +247,12 @@ p { margin: 0; }
   .hero-bg img { object-position: 35% 0%; }
   .hero-bg::after { background: linear-gradient(0deg, rgba(15, 26, 19, 1) 0%, rgba(15, 26, 19, 0) 45%); }
   .farm-photos figure { height: 280px; }
-  .months { grid-template-columns: repeat(6, minmax(0, 1fr)); row-gap: 30px; }
+  .cal-row { grid-template-columns: 74px repeat(12, minmax(0, 1fr)); gap: 3px; }
+  .cal-row > span:first-child { font-size: 13px; }
+  .cal-row > span[data-m] { height: 24px; border-radius: 6px; }
+  .cal-head abbr { display: inline; }
+  .cal-head .cal-full { display: none; }
+  .cal-head > span.now abbr { border-bottom: 2px solid var(--green); }
   .section { padding: 80px 0; }
   .section-head { margin-bottom: 36px; }
   .cats { grid-template-columns: 1fr; gap: 14px; }

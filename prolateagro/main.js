@@ -79,16 +79,23 @@
     });
   }
 
-  // Orange season: mark this month
-  var months = document.querySelectorAll("#months li");
-  var now = document.getElementById("season-now");
+  // Harvest calendar: mark this month and say what's in season
   var m = new Date().getMonth();
-  if (months[m]) {
-    months[m].classList.add("now");
-    var inSeason = months[m].classList.contains("on");
-    if (now) now.innerHTML = inSeason
-      ? "<strong>In season now.</strong> We pick oranges from January to July."
-      : "Our next orange harvest starts in January.";
+  var NAMES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  document.querySelectorAll('.cal [data-m="' + m + '"]').forEach(function (c) { c.classList.add("now"); });
+  document.querySelectorAll(".cal-row .on").forEach(function (c) {
+    c.style.animationDelay = (Number(c.getAttribute("data-m")) * 40) + "ms";
+  });
+  var picking = [];
+  document.querySelectorAll(".cal-row[data-fruit]").forEach(function (row) {
+    if (row.querySelector('[data-m="' + m + '"].on')) picking.push(row.getAttribute("data-fruit"));
+  });
+  var now = document.getElementById("season-now");
+  if (now) {
+    var list = picking.length > 1 ? picking.slice(0, -1).join(", ") + " and " + picking[picking.length - 1] : picking[0];
+    now.innerHTML = picking.length
+      ? "<strong>In season this " + NAMES[m] + ":</strong> " + list + "."
+      : "Nothing is being picked in " + NAMES[m] + ". Ask us what's in stock.";
   }
 
   var y = document.getElementById("year");
